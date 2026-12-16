@@ -88,7 +88,7 @@ Android app and home-screen widget for your Brain's task queue: GitHub issues wi
 
 ## Install
 
-1. Open <https://github.com/rawmahn/brain-core/releases/latest> on the phone, download `boss.apk`, allow installs
+1. Open <https://github.com/outer-loop/brain-core/releases/latest> on the phone, download `boss.apk`, allow installs
    from the browser, install. Every change to `boss/` on Brain Core's `main` makes a new release; install it over the old one.
 2. Make a fine-grained token at <https://github.com/settings/personal-access-tokens/new>: repository access to your
    Brain repo and every task repo; permissions Issues read and write, Contents read and write (card images on the

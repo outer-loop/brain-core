@@ -52,7 +52,7 @@ internal data class QueueSyncResult(val issues: List<Issue>, val temporaryFailur
 /** Settings and the last fetched issue list (the widget draws from it). */
 object Store {
     /** Where every Brain Core user gets the app; Settings links here. */
-    const val RELEASES_URL = "https://github.com/rawmahn/brain-core/releases/latest"
+    const val RELEASES_URL = "https://github.com/outer-loop/brain-core/releases/latest"
 
     private fun prefs(ctx: Context) = ctx.getSharedPreferences("boss", Context.MODE_PRIVATE)
 
