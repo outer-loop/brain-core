@@ -47,7 +47,7 @@ A personal Brain (command center) for working with AI agents (Claude Code, Codex
 - **Repo registry** (`repos.yaml` + `scripts/sync-repos.sh`): every repo with its working branch and `pr_policy`.
 - **Skills**: `autopilot` (do the next task end to end, unattended), `help-human` (turn a fuzzy idea into a plan, one question at a time) `agent-usage` (how much of each agent subscription is left), and for [agents on Sprites](SPRITES.md) `run-on-sprite` and `orchestrator`.
 - **Building blocks** ([blocks/](blocks/README.md), `core/init.sh --add <block>`): a nightly `release`, a daily `product-manager` run, a post-release `deep-test`, the `orchestrator`'s job table, and rules for your `CLAUDE.md` (staging free / production with your OK, collaborators' tasks read-only, fix the friction where it bites). A block's skill stays in core and keeps improving; your product's details go in a small `-local` file next to it.
-- **Boss, the phone app** ([boss/](boss/README.md)): an Android app and widget for the same queue. Answer decision cards with one tap, move tasks, see what your agents did and their subscription usage. It talks to GitHub with your own token; no server. On the machine your agents run on, `scripts/run-record.py` publishes each run for its Activity tab and `scripts/collect-usage.py` the quota snapshot for its Usage tab. Install the APK from [Releases](https://github.com/rawmahn/brain-core/releases/latest).
+- **Boss, the phone app** ([boss/](boss/README.md)): an Android app and widget for the same queue. Answer decision cards with one tap, move tasks, see what your agents did and their subscription usage. It talks to GitHub with your own token; no server. On the machine your agents run on, `scripts/run-record.py` publishes each run for its Activity tab and `scripts/collect-usage.py` the quota snapshot for its Usage tab. Install the APK from [Releases](https://github.com/outer-loop/brain-core/releases/latest).
 
 Your Brain mounts this repo at `core/` as a [git subtree](https://github.com/git/git/blob/master/contrib/subtree/git-subtree.adoc), so every clone, cloud session and CI job has it with no extra step. Your own notes and rules stay in your Brain; `core/` stays shared.
 
@@ -55,7 +55,7 @@ Your Brain mounts this repo at `core/` as a [git subtree](https://github.com/git
 
 **Guided:** tell your agent (Claude Code, Codex, Antigravity, ...)
 
-> Set up Brain Core for me using https://raw.githubusercontent.com/rawmahn/brain-core/main/SETUP.md
+> Set up Brain Core for me using https://raw.githubusercontent.com/outer-loop/brain-core/main/SETUP.md
 
 It checks the prerequisites, runs every command, and sets up your rules, repos and a first task with you, one question at a time ([SETUP.md](SETUP.md)).
 
@@ -64,7 +64,7 @@ It checks the prerequisites, runs every command, and sets up your rules, repos a
 ```bash
 mkdir my-brain && cd my-brain && git init -b main
 git commit --allow-empty -m "Start brain"
-git subtree add --prefix=core https://github.com/rawmahn/brain-core.git main --squash
+git subtree add --prefix=core https://github.com/outer-loop/brain-core.git main --squash
 core/init.sh --owner "Your Name" --github your-account
 git add -A && git commit -m "Set up brain with Brain Core"
 gh repo create my-brain --private --source . --push

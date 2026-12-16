@@ -2,7 +2,7 @@
 
 Instructions for an agent that sets up a Brain workspace (command center, powered by Brain Core) **together with its owner, in a dialog**. Start it with one line in Claude Code, Codex, Antigravity, or any agent that can run a shell and fetch a URL:
 
-> Set up Brain Core for me using https://raw.githubusercontent.com/rawmahn/brain-core/main/SETUP.md
+> Set up Brain Core for me using https://raw.githubusercontent.com/outer-loop/brain-core/main/SETUP.md
 
 Run it again inside an existing workspace to finish an interrupted setup or to add repos later.
 
@@ -59,7 +59,7 @@ Then:
 mkdir -p <path> && cd <path>
 git init -b main
 git commit --allow-empty -m "Start brain"
-git subtree add --prefix=core https://github.com/rawmahn/brain-core.git main --squash
+git subtree add --prefix=core https://github.com/outer-loop/brain-core.git main --squash
 core/init.sh --owner "<owner>" --github <account> --name <name>
 git add -A && git commit -m "Set up brain with Brain Core"
 ```

@@ -2,7 +2,11 @@
 
 Brain Core uses [semantic versioning](https://semver.org) from v0.1.0 on: a minor version for new features or a changed task format, a patch for fixes. Until v1.0 a minor release may change the format; the notes say what to do.
 
-Update a workspace with `scripts/core.sh pull` (or `git subtree pull --prefix=core https://github.com/rawmahn/brain-core.git main --squash`). The Boss app has its own builds (`boss-<n>` on [Releases](https://github.com/rawmahn/brain-core/releases)).
+Update a workspace with `scripts/core.sh pull` (or `git subtree pull --prefix=core https://github.com/outer-loop/brain-core.git main --squash`). The Boss app has its own builds (`boss-<n>` on [Releases](https://github.com/outer-loop/brain-core/releases)).
+
+## Unreleased
+
+**Brain Core moved to the [outer-loop](https://github.com/outer-loop) organization:** `github.com/outer-loop/brain-core`. GitHub redirects the old `rawmahn/brain-core` web and git URLs, so nothing breaks, but point your workspace at the new home: set `core.remote` in `workspace.yaml` to `https://github.com/outer-loop/brain-core.git`. The Boss app's update link points to the new Releases page.
 
 ## v0.2.0 (2026-12-08)
 
