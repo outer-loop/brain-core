@@ -6,6 +6,8 @@ Update a workspace with `scripts/core.sh pull` (or `git subtree pull --prefix=co
 
 ## Unreleased
 
+**Say what's saved** (manual, standing rules): when a reply in a session with the owner wraps up a step, it ends with a short line such as `[saved ✓ · open: <question>]`, saying whether everything decided is committed and pushed and what is still open, so nothing decided in a chat gets lost when the session ends.
+
 **Brain Core moved to the [outer-loop](https://github.com/outer-loop) organization:** `github.com/outer-loop/brain-core`. GitHub redirects the old `rawmahn/brain-core` web and git URLs, so nothing breaks, but point your workspace at the new home: set `core.remote` in `workspace.yaml` to `https://github.com/outer-loop/brain-core.git`. The Boss app's update link points to the new Releases page.
 
 ## v0.2.0 (2026-12-08)

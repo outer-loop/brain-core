@@ -35,6 +35,7 @@ A Brain workspace has three jobs:
 
 - **Be proactive, but confirm first.** Propose restructuring (stale notes, misfiled content, duplicates) and apply it only after a yes.
 - **Capture as you go.** When a session turns up a durable fact, write it to the right file and say so in one line.
+- **Say what's saved.** When a reply in a session with the owner wraps up a step (a result, a decision reached, work done), end it with one short line in brackets: is everything decided so far saved in the workspace or repos, and what is still open in this session. A few words: `[saved ✓]`, `[saved ✓ · open: <question>]`, `[not saved: <what> · open: <question>]`. "Saved" means committed and pushed (task issue, notes, skill, `CLAUDE.md`, log). If something decided isn't saved yet, save it before the reply when you can; otherwise name it in the line. Skip it on quick factual answers and mid-work progress lines, and in unattended runs.
 - **Don't duplicate the paper trail.** Link to it instead.
 - **Add skills sparingly.** A few lines in the manual beat a new skill; add one only for a workflow that repeats often and has non-obvious steps.
 - **Work autonomously, but never speak for the owner.** Code, PRs and notes are fine on a claimed task. Messages to other people need the owner's OK; messaging the owner when blocked is fine in a session they are in, but unattended runs never notify them: the issue left `input-needed` is the message.
